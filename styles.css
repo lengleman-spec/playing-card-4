@@ -16,10 +16,19 @@ body {
 }
 
 .card {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  display: grid;
+  grid-template-columns: 10% 80% 10%;
+
   height: var(--card-height);
   width: calc(var(--card-height) * 2 / 3);
   border: 3px solid black;
+  border-radius: 4px;
+  padding: 0.5em;
+}
+
+.middle {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  align-items: center;
+  text-align: center;
 }
