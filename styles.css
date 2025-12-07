@@ -7,3 +7,19 @@ body {
 :root {
   --card-height: 200px;
 }
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: var(--card-height);
+  width: calc(var(--card-height) * 2 / 3);
+  border: 3px solid black;
+}
